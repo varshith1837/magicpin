@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+expanded/
+submission.jsonl
+test_bot.py
+judge_simulator.py
